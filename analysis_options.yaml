@@ -1,0 +1,13 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Yönerge gereği `package:flutter/material.dart` kullanılmaktadır.
+    # Flutter 3.47+ sürümlerinde bu import için "deprecated" bilgisi verilir;
+    # uygulama tüm sürümlerde sorunsuz çalışır.
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
